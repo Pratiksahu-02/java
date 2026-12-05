@@ -1,0 +1,67 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "SeriesPrint",
+            "request": "launch",
+            "mainClass": "SeriesPrint",
+            "projectName": "java_4595b23c"
+        },
+        {
+            "type": "java",
+            "name": "PrimeRange",
+            "request": "launch",
+            "mainClass": "PrimeRange",
+            "projectName": "java_4595b23c"
+        },
+        {
+            "type": "java",
+            "name": "Q1_ClassAndObject",
+            "request": "launch",
+            "mainClass": "Q1_ClassAndObject",
+            "projectName": "java_4595b23c"
+        },
+        {
+            "type": "java",
+            "name": "constructor",
+            "request": "launch",
+            "mainClass": "string.constructor",
+            "projectName": "java_4595b23c"
+        },
+        {
+            "type": "java",
+            "name": "compare_to",
+            "request": "launch",
+            "mainClass": "string.compare_to",
+            "projectName": "java_4595b23c"
+        },
+        {
+            "type": "java",
+            "name": "S_IM_by_operation",
+            "request": "launch",
+            "mainClass": "string.S_IM_by_operation",
+            "projectName": "java_4595b23c"
+        },
+        {
+            "type": "java",
+            "name": "string_immutablity_by_equal_M",
+            "request": "launch",
+            "mainClass": "string.string_immutablity_by_equal_M",
+            "projectName": "java_4595b23c"
+        },
+        {
+            "type": "java",
+            "name": "string_immutablity",
+            "request": "launch",
+            "mainClass": "string.string_immutablity",
+            "projectName": "java_4595b23c"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        }
+    ]
+}
